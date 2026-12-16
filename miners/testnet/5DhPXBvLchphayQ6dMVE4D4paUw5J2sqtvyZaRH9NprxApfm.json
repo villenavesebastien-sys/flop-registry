@@ -1,0 +1,8 @@
+{
+  "account": "5DhPXBvLchphayQ6dMVE4D4paUw5J2sqtvyZaRH9NprxApfm",
+  "endpoint": "https://flop-test-1.maro.dpdns.org:8443",
+  "source": "scan",
+  "references": [
+    "https://flop-test-1.maro.dpdns.org"
+  ]
+}

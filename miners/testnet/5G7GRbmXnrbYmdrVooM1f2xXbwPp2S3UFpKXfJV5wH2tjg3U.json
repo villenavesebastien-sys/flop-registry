@@ -1,0 +1,9 @@
+{
+  "account": "5G7GRbmXnrbYmdrVooM1f2xXbwPp2S3UFpKXfJV5wH2tjg3U",
+  "endpoint": "https://miner.tedarikedin.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2582",
+    "https://github.com/flop-labs/network/issues/2296"
+  ]
+}

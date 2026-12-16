@@ -1,0 +1,8 @@
+{
+  "account": "5GWv8BJzpircyJqF9LdVDvyFPwZmMUCbjLo4JPKJ6Qgq7ewV",
+  "endpoint": "https://p5.floppinminer.live",
+  "source": "scan",
+  "references": [
+    "https://github.com/joachimber/flop-testnet-miners/pull/121"
+  ]
+}

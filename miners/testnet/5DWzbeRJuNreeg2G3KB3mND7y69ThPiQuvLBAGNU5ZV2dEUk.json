@@ -1,0 +1,8 @@
+{
+  "account": "5DWzbeRJuNreeg2G3KB3mND7y69ThPiQuvLBAGNU5ZV2dEUk",
+  "endpoint": "https://flop-miner-testnet.my-little-home.net:8443",
+  "source": "scan",
+  "references": [
+    "https://flop-miner-testnet.my-little-home.net"
+  ]
+}

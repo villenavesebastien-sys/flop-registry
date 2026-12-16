@@ -1,0 +1,8 @@
+{
+  "account": "5H1Ve1xwVCmypmNEjbSCzqAKkqGRgLajrgV5XC5in8NcvCXP",
+  "endpoint": "https://flop-miner-13.dev.apps.quantstamp.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7727549515"
+  ]
+}

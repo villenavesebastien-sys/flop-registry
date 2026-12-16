@@ -1,0 +1,9 @@
+{
+  "account": "5Cz5NGVsUP6f5P86aNJHoc3x9MiNpL6KQVTzVatr7uVk1TxB",
+  "endpoint": "https://m1.acksnalck.xyz.ci",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3704",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7727968657"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "account": "5H19bUqrgmX7TZ3m4zTet9UhxZAZMyEBVjBpB3PzjzmbkLFQ",
+  "endpoint": "https://miner.algochip.ai",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3469"
+  ]
+}
